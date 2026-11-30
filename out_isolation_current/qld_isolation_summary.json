@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-30T03:21:19.490515+00:00",
+  "created_at": "2026-11-30T04:18:51.884505+00:00",
   "script": "qld_isolation_proper_v6.py",
   "inputs": {
     "graph": "graph/qld_drive.graphml",
@@ -25,15 +25,15 @@
   "closure_source": {
     "source_mode": "geojson_file",
     "source_path": "runtime/closures_qld_current_for_analysis.geojson",
-    "raw_count": 639,
-    "normalised_count": 356,
+    "raw_count": 640,
+    "normalised_count": 358,
     "errors": []
   },
   "counts": {
-    "closures_normalised": 356,
-    "closures_active": 356,
-    "closures_impassable_blocking": 101,
-    "closures_all_blocking": 147,
+    "closures_normalised": 358,
+    "closures_active": 358,
+    "closures_impassable_blocking": 104,
+    "closures_all_blocking": 150,
     "places": 2058,
     "hubs": 9,
     "snapped_hubs": 9,
@@ -41,13 +41,13 @@
     "graph_edges": 1324736,
     "qld_traversal_nodes": "",
     "qld_traversal_edges": "",
-    "blocked_edges_impassable_only": 528,
-    "blocked_edges_all_blocking": 1268,
+    "blocked_edges_impassable_only": 538,
+    "blocked_edges_all_blocking": 1278,
     "reachable_nodes_before": 518840,
     "state_border_nodes": 11494,
     "state_border_reachable_nodes_before": 518932,
-    "reachable_nodes_impassable_only": 518519,
-    "reachable_nodes_all_blocking": 517989,
+    "reachable_nodes_impassable_only": 518518,
+    "reachable_nodes_all_blocking": 517988,
     "hub_components_before": {
       "components_with_hubs": 1,
       "largest_hub_component_size": 9,
@@ -70,7 +70,7 @@
       "isolated_with_restrictions": 1,
       "isolated_full_closures": 2
     },
-    "unmatched_closure_rows": 8
+    "unmatched_closure_rows": 6
   },
   "outputs": {
     "closures_csv": "out_isolation_current/closures_qld_current.csv",
