@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T15:16:13.215714+00:00",
+  "checked_at": "2026-12-01T16:16:24.641402+00:00",
   "policy": {
     "temporal_filter": "Exclude features before duration.start and after duration.end. Missing/unparseable timestamps are retained.",
     "area_alert": "For area_alert=true, only explicit line geometry can block the road graph. Polygon/point geometry is retained as non-blocking context.",
