@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-03T10:16:15.989470+00:00",
+  "checked_at": "2026-12-03T11:16:20.564697+00:00",
   "policy": {
     "temporal_filter": "Exclude features before duration.start and after duration.end. Missing/unparseable timestamps are retained.",
     "area_alert": "For area_alert=true, only explicit line geometry can block the road graph. Polygon/point geometry is retained as non-blocking context.",
     "recurrences": "When recurrence metadata is present, duration start/end are used as the outer activity envelope; recurrence-specific subwindows are not interpreted by this preprocessor."
   },
-  "input_features": 640,
-  "output_features": 604,
-  "ordinary_features_kept": 604,
+  "input_features": 644,
+  "output_features": 608,
+  "ordinary_features_kept": 608,
   "future_excluded": 26,
   "expired_excluded": 10,
   "invalid_time_kept": 0,
