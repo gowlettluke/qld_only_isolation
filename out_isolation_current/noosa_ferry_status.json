@@ -3,7 +3,7 @@
   "check_url": "https://status.noosa-northshoreferries.com.au/",
   "source_url": "https://status.noosa-northshoreferries.com.au/",
   "info_url": "https://noosa-northshoreferries.com.au/ferry-info/",
-  "fetched_at": "2026-12-10T23:15:49.911833+00:00",
+  "fetched_at": "2026-12-11T00:15:46.710517+00:00",
   "http_status": 200,
   "evidence": "Online Payment Outage - Friday 11th December We are currently experiencing technical difficulties with the online payment system on our website. You can still pay for your ferry travel onboard during this time. We apologise for any inconvenience caused and thank you for your patience.",
   "error": "",
@@ -39,8 +39,8 @@
       "graph_path": "graph/qld_drive.graphml"
     }
   },
-  "input_feature_count": 588,
-  "output_feature_count": 588,
+  "input_feature_count": 586,
+  "output_feature_count": 586,
   "noosa_ferry_event_injected": false,
   "noosa_ferry_event_mode": "none",
   "cooloola_4wd_conditional_event_injected": false
