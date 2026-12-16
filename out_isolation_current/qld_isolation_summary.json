@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-16T13:19:57.193445+00:00",
+  "created_at": "2026-12-16T14:19:57.916544+00:00",
   "script": "qld_isolation_proper_v6.py",
   "inputs": {
     "graph": "graph/qld_drive.graphml",
@@ -25,7 +25,7 @@
   "closure_source": {
     "source_mode": "geojson_file",
     "source_path": "runtime/closures_qld_current_for_analysis.geojson",
-    "raw_count": 494,
+    "raw_count": 493,
     "normalised_count": 242,
     "errors": []
   },
