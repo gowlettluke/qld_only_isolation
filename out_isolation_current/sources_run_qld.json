@@ -2,6 +2,6 @@
   "source_mode": "geojson_file",
   "source_path": "runtime/closures_qld_current_for_analysis.geojson",
   "raw_count": 457,
-  "normalised_count": 251,
+  "normalised_count": 250,
   "errors": []
 }
