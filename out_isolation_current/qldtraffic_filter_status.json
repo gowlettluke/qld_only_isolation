@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T15:16:18.175836+00:00",
+  "checked_at": "2026-12-21T16:16:08.818359+00:00",
   "policy": {
     "temporal_filter": "Exclude features before duration.start and after duration.end. Missing/unparseable timestamps are retained.",
     "area_alert": "For area_alert=true, only explicit line geometry can block the road graph. Polygon/point geometry is retained as non-blocking context.",
@@ -7,15 +7,15 @@
   },
   "input_features": 465,
   "output_features": 433,
-  "ordinary_features_kept": 432,
+  "ordinary_features_kept": 433,
   "future_excluded": 19,
   "expired_excluded": 13,
   "invalid_time_kept": 0,
   "recurrence_envelope_events": 47,
-  "area_alert_events": 1,
+  "area_alert_events": 0,
   "area_alert_line_features": 0,
-  "area_alert_context_features": 1,
-  "area_alert_no_line_events": 1,
+  "area_alert_context_features": 0,
+  "area_alert_no_line_events": 0,
   "malformed_area_alert_kept": 0,
   "future_event_ids": [
     "844093",
@@ -54,7 +54,5 @@
     "847222"
   ],
   "invalid_time_event_ids": [],
-  "area_alert_no_line_event_ids": [
-    "850371"
-  ]
+  "area_alert_no_line_event_ids": []
 }
