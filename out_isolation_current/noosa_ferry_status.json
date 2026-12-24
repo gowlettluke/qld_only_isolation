@@ -3,7 +3,7 @@
   "check_url": "https://status.noosa-northshoreferries.com.au/",
   "source_url": "https://status.noosa-northshoreferries.com.au/",
   "info_url": "https://noosa-northshoreferries.com.au/ferry-info/",
-  "fetched_at": "2026-12-24T05:15:45.029345+00:00",
+  "fetched_at": "2026-12-24T06:15:50.788746+00:00",
   "http_status": 200,
   "evidence": "Operational Update - 23rd Dec 2026 Due to recent heavy rainfall across the region, a Minor Flood Warning has been issued for the Noosa River. At this stage, Noosa Northshore Ferries will remain open and operating as normal for residents, workers, and visitors travelling between Tewantin and Noosa Northshore on Wednesday 23rd December 2026. We will continue to closely monitor river conditions as upstream water moves through the Noosa River system. Updates will be provided if there are any changes to services, including possible deviations from our regular operating hours. Due to elevated river levels, ferry ramps remain steeper than usual. Customers travelling in buses, motorhomes, lowered vehicles, or vehicles towing trailers are asked to take extra care when boarding and disembarking the ferry, and to follow all instructions from our deck crew to ensure safe loading and unloading. We en",
   "error": "",
@@ -39,8 +39,8 @@
       "graph_path": "graph/qld_drive.graphml"
     }
   },
-  "input_feature_count": 489,
-  "output_feature_count": 489,
+  "input_feature_count": 485,
+  "output_feature_count": 485,
   "noosa_ferry_event_injected": false,
   "noosa_ferry_event_mode": "none",
   "cooloola_4wd_conditional_event_injected": false
