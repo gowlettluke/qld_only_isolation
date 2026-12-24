@@ -114,6 +114,44 @@
         "hub_route_distance_m": "",
         "hub_route_geojson": ""
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.7442483,
+          -15.4775212
+        ]
+      },
+      "properties": {
+        "place_id": "qld_locality_5574",
+        "name": "Kowanyama",
+        "place_type": "locality_road_representative_point",
+        "state": "QLD",
+        "lga": "Kowanyama Aboriginal Shire",
+        "is_hub": false,
+        "nearest_node": "158161",
+        "snap_distance_m": 0.0,
+        "snap_strategy": "nearest",
+        "snap_note": "Nearest graph node is already in a pre-closure hub-connected component.",
+        "hub_access_before": true,
+        "hub_access_impassable_only": false,
+        "hub_access_all_blocking": false,
+        "reachable_hubs_before": 9,
+        "reachable_hubs_impassable_only": 0,
+        "reachable_hubs_all_blocking": 0,
+        "state_border_access_before": true,
+        "reachable_state_borders_before": "State Border",
+        "hub_network_warning": "",
+        "isolation_category": "isolated_full_closures",
+        "isolation_confidence": "medium",
+        "isolation_reason": "Place cannot reach any modelled hub after active impassable closures are blocked.",
+        "nearby_blocking_closures_json": "[{\"closure_id\": \"qld.qldtraffic.0d894f6b8600a2a47e66\", \"source_event_id\": \"851066\", \"distance_m\": 27546.0, \"category_norm\": \"road_closed\", \"passability_norm\": \"impassable\", \"status_norm\": \"active\", \"reason_norm\": \"flood\", \"title\": \"\", \"description\": \"Mitchell River in flood. | Road closed to all traffic\", \"road_name\": \"Shelfo Road\", \"locality\": \"Kowanyama\", \"restrictions_text\": \"Do not drive in flood waters\", \"raw_advice\": \"Do not drive in flood waters\", \"raw_event_type\": \"Flooding\", \"raw_event_subtype\": \"Long-term flooding\", \"raw_impact_type\": \"Closures\", \"raw_impact_subtype\": \"Road closed to all traffic\", \"url\": \"https://api.qldtraffic.qld.gov.au/v2/events/851066\"}, {\"closure_id\": \"qld.qldtraffic.92e816fe3b6cf5bd28bc\", \"source_event_id\": \"770764\", \"distance_m\": 91269.8, \"category_norm\": \"road_closed\", \"passability_norm\": \"impassable\", \"status_norm\": \"active\", \"reason_norm\": \"flood\", \"title\": \"\", \"description\": \"Dunbar to Koolatah | Road closed to all traffic\", \"road_name\": \"Dunbar Koolatah Road / Dunbar Kowanyama Road / Koolatah Access\", \"locality\": \"Maramie / Yagoonya\", \"restrictions_text\": \"Do not drive in flood waters\", \"raw_advice\": \"Do not drive in flood waters\", \"raw_event_type\": \"Flooding\", \"raw_event_subtype\": \"Long-term flooding\", \"raw_impact_type\": \"Closures\", \"raw_impact_subtype\": \"Road closed to all traffic\", \"url\": \"https://api.qldtraffic.qld.gov.au/v2/events/770764\"}, {\"closure_id\": \"qld.qldtraffic.ab683581a9ff9bd26d15\", \"source_event_id\": \"539691\", \"distance_m\": 478121.1, \"category_norm\": \"road_closed\", \"passability_norm\": \"impassable\", \"status_norm\": \"active\", \"reason_norm\": \"unknown\", \"title\": \"\", \"description\": \"Coolabbi Creek Bridge on Gotak Road, Evelyn is temporarily closed. Motorists are encouraged to observe signage and seek alternate route. | Road closed to all traffic\", \"road_name\": \"Go Tack Road\", \"locality\": \"Evelyn\", \"restrictions_text\": \"Seek alternative transport method\", \"raw_advice\": \"Seek alternative transport method\", \"raw_event_type\": \"Hazard\", \"raw_event_subtype\": \"Bridge or culvert damaged\", \"raw_impact_type\": \"Closures\", \"raw_impact_subtype\": \"Road closed to all traffic\", \"url\": \"https://api.qldtraffic.qld.gov.au/v2/events/539691\"}, {\"closure_id\": \"qld.qldtraffic.66eedb63fb5cd0ffee66\", \"source_event_id\": \"836136\", \"distance_m\": 578569.9, \"category_norm\": \"road_closed\", \"passability_norm\": \"impassable\", \"status_norm\": \"active\", \"reason_norm\": \"flood\", \"title\": \"\", \"description\": \"Yelvertoft/Thorntania Road to Barkly Highway | Road closed to all traffic\", \"road_name\": \"Gregory Downs Camooweal Road\", \"locality\": \"Camooweal\", \"restrictions_text\": \"Do not drive in flood waters\", \"raw_advice\": \"Do not drive in flood waters\", \"raw_event_type\": \"Flooding\", \"raw_event_subtype\": \"Long-term flooding\", \"raw_impact_type\": \"Closures\", \"raw_impact_subtype\": \"Road closed to all traffic\", \"url\": \"https://api.qldtraffic.qld.gov.au/v2/events/836136\"}, {\"closure_id\": \"qld.qldtraffic.4043fdf95f06ec1fd0e0\", \"source_event_id\": \"843115\", \"distance_m\": 903956.9, \"category_norm\": \"road_closed\", \"passability_norm\": \"impassable\", \"status_norm\": \"active\", \"reason_norm\": \"flood\", \"title\": \"\", \"description\": \"Glenormiston to QLD Border with NT | Road closed to all traffic\", \"road_name\": \"Donohue Highway\", \"locality\": \"Carrandotta / Toko\", \"restrictions_text\": \"Do not drive in flood waters\", \"raw_advice\": \"Do not drive in flood waters\", \"raw_event_type\": \"Flooding\", \"raw_event_subtype\": \"Long-term flooding\", \"raw_impact_type\": \"Closures\", \"raw_impact_subtype\": \"Road closed to all traffic\", \"url\": \"https://api.qldtraffic.qld.gov.au/v2/events/843115\"}]",
+        "hub_route_name": "",
+        "hub_route_distance_m": "",
+        "hub_route_geojson": ""
+      }
     }
   ]
 }
