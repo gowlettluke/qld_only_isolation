@@ -3,7 +3,7 @@
   "check_url": "https://status.noosa-northshoreferries.com.au/",
   "source_url": "https://status.noosa-northshoreferries.com.au/",
   "info_url": "https://noosa-northshoreferries.com.au/ferry-info/",
-  "fetched_at": "2026-12-25T04:15:41.470830+00:00",
+  "fetched_at": "2026-12-25T05:15:44.955308+00:00",
   "http_status": 200,
   "evidence": "Operational Update - 25th & 26th Dec 2026 Due to recent heavy rainfall across the region, a Minor Flood Warning has been issued for the Noosa River. At this stage, ﻿Noosa Northshore Ferries may need to close temporarily during morning high tides. ﻿ We will continue to closely monitor river conditions as upstream water moves through the Noosa River system. Updates will be provided if there are any changes to services, including possible deviations from our regular operating hours. We encourage customers to check our website and social media pages for the latest updates before travelling. We appreciate everyone’s patience and understanding while we monitor conditions.",
   "error": "",
@@ -39,8 +39,8 @@
       "graph_path": "graph/qld_drive.graphml"
     }
   },
-  "input_feature_count": 481,
-  "output_feature_count": 481,
+  "input_feature_count": 485,
+  "output_feature_count": 485,
   "noosa_ferry_event_injected": false,
   "noosa_ferry_event_mode": "none",
   "cooloola_4wd_conditional_event_injected": false
