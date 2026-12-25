@@ -3,9 +3,9 @@
   "check_url": "https://status.noosa-northshoreferries.com.au/",
   "source_url": "https://status.noosa-northshoreferries.com.au/",
   "info_url": "https://noosa-northshoreferries.com.au/ferry-info/",
-  "fetched_at": "2026-12-25T06:16:02.791250+00:00",
+  "fetched_at": "2026-12-25T07:15:44.305633+00:00",
   "http_status": 200,
-  "evidence": "Operational Update - 25th & 26th Dec 2026 Due to recent heavy rainfall across the region, a Minor Flood Warning has been issued for the Noosa River. At this stage, ﻿Noosa Northshore Ferries may need to close temporarily during morning high tides. ﻿ We will continue to closely monitor river conditions as upstream water moves through the Noosa River system. Updates will be provided if there are any changes to services, including possible deviations from our regular operating hours. We encourage customers to check our website and social media pages for the latest updates before travelling. We appreciate everyone’s patience and understanding while we monitor conditions.",
+  "evidence": "Operational Update - 26th Dec 2026 Boxing Day Delays Please be prepared for potentially long delays due to flooding on Moorindil Street and Maximillian Road. We may have to temporarily close during tomorrow morning high tide, depending on road closures and the effect of the flooding on the river. Boxing Day is generally one of the busiest day of the year for traffic so please allow for the additional wait times. Please be patient with our hard-working staff who are trying their best during the holiday period and floods.",
   "error": "",
   "map_lat": -26.37347272926862,
   "map_lon": 153.0387010954322,
@@ -39,8 +39,8 @@
       "graph_path": "graph/qld_drive.graphml"
     }
   },
-  "input_feature_count": 479,
-  "output_feature_count": 479,
+  "input_feature_count": 474,
+  "output_feature_count": 474,
   "noosa_ferry_event_injected": false,
   "noosa_ferry_event_mode": "none",
   "cooloola_4wd_conditional_event_injected": false
