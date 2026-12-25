@@ -3,7 +3,7 @@
   "check_url": "https://status.noosa-northshoreferries.com.au/",
   "source_url": "https://status.noosa-northshoreferries.com.au/",
   "info_url": "https://noosa-northshoreferries.com.au/ferry-info/",
-  "fetched_at": "2026-12-25T11:15:51.177057+00:00",
+  "fetched_at": "2026-12-25T12:15:42.959441+00:00",
   "http_status": 200,
   "evidence": "Operational Update - 26th Dec 2026 Boxing Day Delays Please be prepared for potentially long delays due to flooding on Moorindil Street and Maximillian Road. We may have to temporarily close during tomorrow morning high tide, depending on road closures and the effect of the flooding on the river. Boxing Day is generally one of the busiest day of the year for traffic so please allow for the additional wait times. Please be patient with our hard-working staff who are trying their best during the holiday period and floods.",
   "error": "",
@@ -39,8 +39,8 @@
       "graph_path": "graph/qld_drive.graphml"
     }
   },
-  "input_feature_count": 470,
-  "output_feature_count": 470,
+  "input_feature_count": 474,
+  "output_feature_count": 474,
   "noosa_ferry_event_injected": false,
   "noosa_ferry_event_mode": "none",
   "cooloola_4wd_conditional_event_injected": false
