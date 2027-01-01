@@ -1,5 +1,5 @@
 {
-  "created_at": "2027-01-01T21:19:13.415195+00:00",
+  "created_at": "2027-01-01T22:21:08.133095+00:00",
   "script": "qld_isolation_proper_v6.py",
   "inputs": {
     "graph": "graph/qld_drive.graphml",
@@ -32,8 +32,8 @@
   "counts": {
     "closures_normalised": 247,
     "closures_active": 247,
-    "closures_impassable_blocking": 38,
-    "closures_all_blocking": 69,
+    "closures_impassable_blocking": 37,
+    "closures_all_blocking": 68,
     "places": 2058,
     "hubs": 9,
     "snapped_hubs": 9,
@@ -41,8 +41,8 @@
     "graph_edges": 1324736,
     "qld_traversal_nodes": "",
     "qld_traversal_edges": "",
-    "blocked_edges_impassable_only": 224,
-    "blocked_edges_all_blocking": 820,
+    "blocked_edges_impassable_only": 220,
+    "blocked_edges_all_blocking": 816,
     "reachable_nodes_before": 518840,
     "state_border_nodes": 11494,
     "state_border_reachable_nodes_before": 518932,
