@@ -1,5 +1,5 @@
 {
-  "created_at": "2027-01-02T10:19:25.303769+00:00",
+  "created_at": "2027-01-02T11:19:53.264391+00:00",
   "script": "qld_isolation_proper_v6.py",
   "inputs": {
     "graph": "graph/qld_drive.graphml",
@@ -25,13 +25,13 @@
   "closure_source": {
     "source_mode": "geojson_file",
     "source_path": "runtime/closures_qld_current_for_analysis.geojson",
-    "raw_count": 399,
-    "normalised_count": 239,
+    "raw_count": 400,
+    "normalised_count": 240,
     "errors": []
   },
   "counts": {
-    "closures_normalised": 239,
-    "closures_active": 239,
+    "closures_normalised": 240,
+    "closures_active": 240,
     "closures_impassable_blocking": 35,
     "closures_all_blocking": 66,
     "places": 2058,
